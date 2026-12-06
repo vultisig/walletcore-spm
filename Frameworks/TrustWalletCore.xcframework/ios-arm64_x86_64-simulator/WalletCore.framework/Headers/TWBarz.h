@@ -5,14 +5,20 @@
 #pragma once
 
 #include "TWBase.h"
+#include "TWData.h"
 #include "TWString.h"
 #include "TWPublicKey.h"
-#include "TWData.h"
 
 TW_EXTERN_C_BEGIN
 
 TW_EXPORT_CLASS
 struct TWBarz;
+
+/// Calculate a counterfactual address for the smart contract wallet
+/// 
+/// \param input The serialized data of ContractAddressInput.
+/// \return The address.
+TW_EXPORT_STATIC_METHOD TWString *_Nullable TWBarzGetCounterfactualAddress(TWData *_Nonnull input);
 
 /// Returns the init code parameter of ERC-4337 User Operation
 /// 
@@ -45,11 +51,5 @@ TW_EXPORT_STATIC_METHOD TWData *_Nullable TWBarzGetPrefixedMsgHash(TWData *_Nonn
 /// \param input The serialized data of DiamondCutInput.
 /// \return The diamond cut code.
 TW_EXPORT_STATIC_METHOD TWData *_Nullable TWBarzGetDiamondCutCode(TWData *_Nonnull input);
-
-/// Calculate a counterfactual address for the smart contract wallet
-/// 
-/// \param input The serialized data of ContractAddressInput.
-/// \return The address.
-TW_EXPORT_STATIC_METHOD TWString *_Nullable TWBarzGetCounterfactualAddress(TWData *_Nonnull input);
 
 TW_EXTERN_C_END

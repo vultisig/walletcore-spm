@@ -13,21 +13,6 @@ TW_EXTERN_C_BEGIN
 TW_EXPORT_CLASS
 struct TWEthereum;
 
-/// Returns EIP-1014 Create2 address
-/// 
-/// \param from *non-null* string.
-/// \param salt *non-null* data.
-/// \param init_code_hash *non-null* data.
-/// \return the EIP-1014 Create2 address.
-TW_EXPORT_STATIC_METHOD TWString *_Nullable TWEthereumEip1014Create2Address(TWString *_Nonnull from, TWData *_Nonnull salt, TWData *_Nonnull initCodeHash);
-
-/// Returns EIP-1967 proxy init code
-/// 
-/// \param logic_address *non-null* string.
-/// \param data *non-null* data.
-/// \return the EIP-1967 proxy init code.
-TW_EXPORT_STATIC_METHOD TWData *_Nullable TWEthereumEip1967ProxyInitCode(TWString *_Nonnull logicAddress, TWData *_Nonnull data);
-
 /// Returns the checksummed address.
 /// 
 /// \param address *non-null* string.
@@ -42,5 +27,20 @@ TW_EXPORT_STATIC_METHOD TWString *_Nullable TWEthereumAddressChecksummed(TWStrin
 /// \param index *non-null* string.
 /// \return the account path.
 TW_EXPORT_STATIC_METHOD TWString *_Nullable TWEthereumEip2645GetPath(TWString *_Nonnull ethAddress, TWString *_Nonnull layer, TWString *_Nonnull application, TWString *_Nonnull index);
+
+/// Returns EIP-1014 Create2 address
+/// 
+/// \param from *non-null* string.
+/// \param salt *non-null* data.
+/// \param init_code_hash *non-null* data.
+/// \return the EIP-1014 Create2 address.
+TW_EXPORT_STATIC_METHOD TWString *_Nullable TWEthereumEip1014Create2Address(TWString *_Nonnull from, TWData *_Nonnull salt, TWData *_Nonnull initCodeHash);
+
+/// Returns EIP-1967 proxy init code
+/// 
+/// \param logic_address *non-null* string.
+/// \param data *non-null* data.
+/// \return the EIP-1967 proxy init code.
+TW_EXPORT_STATIC_METHOD TWData *_Nullable TWEthereumEip1967ProxyInitCode(TWString *_Nonnull logicAddress, TWData *_Nonnull data);
 
 TW_EXTERN_C_END

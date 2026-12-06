@@ -1044,11 +1044,11 @@ extension WalletCore::TW_Barz_Proto_DiamondCutInput : WalletCoreSwiftProtobuf::M
   }
 }
 @_hasMissingDesignatedInitializers final public class Barz {
+  public static func getCounterfactualAddress(input: Foundation::Data) -> Swift::String?
   public static func getInitCode(factory: Swift::String, publicKey: WalletCore::PublicKey, verificationFacet: Swift::String, salt: Swift::Int32) -> Foundation::Data?
   public static func getFormattedSignature(signature: Foundation::Data, challenge: Foundation::Data, authenticatorData: Foundation::Data, clientDataJson: Swift::String) -> Foundation::Data?
   public static func getPrefixedMsgHash(msgHash: Foundation::Data, barzAddress: Swift::String, chainId: Swift::Int32) -> Foundation::Data?
   public static func getDiamondCutCode(input: Foundation::Data) -> Foundation::Data?
-  public static func getCounterfactualAddress(input: Foundation::Data) -> Swift::String?
   @objc deinit
 }
 public struct Base32 {
@@ -2948,9 +2948,9 @@ extension WalletCore::TW_Biz_Proto_ExecuteWithSignatureInput : WalletCoreSwiftPr
   }
 }
 @_hasMissingDesignatedInitializers final public class Biz {
+  public static func getEncodedHash(chainId: Foundation::Data, codeAddress: Swift::String, codeName: Swift::String, codeVersion: Swift::String, typeHash: Swift::String, domainSeparatorHash: Swift::String, sender: Swift::String, userOpHash: Swift::String) -> Foundation::Data?
   public static func getSignedHash(hash: Swift::String, privateKey: Swift::String) -> Foundation::Data?
   public static func signExecuteWithSignatureCall(input: Foundation::Data) -> Foundation::Data?
-  public static func getEncodedHash(chainId: Foundation::Data, codeAddress: Swift::String, codeName: Swift::String, codeVersion: Swift::String, typeHash: Swift::String, domainSeparatorHash: Swift::String, sender: Swift::String, userOpHash: Swift::String) -> Foundation::Data?
   @objc deinit
 }
 public typealias BizPasskeySessionEncodingHashParams = WalletCore::TW_BizPasskeySession_Proto_EncodingHashParams
@@ -3040,11 +3040,11 @@ extension WalletCore::TW_BizPasskeySession_Proto_ExecuteWithSignatureInput : Wal
   }
 }
 @_hasMissingDesignatedInitializers final public class BizPasskeySession {
-  public static func signExecuteWithSignatureCall(input: Foundation::Data) -> Foundation::Data?
-  public static func encodeExecuteWithPasskeySessionCall(input: Foundation::Data) -> Foundation::Data?
   public static func encodeRegisterSessionCall(sessionPasskeyPublicKey: WalletCore::PublicKey, validUntilTimestamp: Foundation::Data) -> Foundation::Data?
   public static func encodeRemoveSessionCall(sessionPasskeyPublicKey: WalletCore::PublicKey) -> Foundation::Data?
   public static func encodePasskeySessionNonce(nonce: Foundation::Data) -> Foundation::Data?
+  public static func encodeExecuteWithPasskeySessionCall(input: Foundation::Data) -> Foundation::Data?
+  public static func signExecuteWithSignatureCall(input: Foundation::Data) -> Foundation::Data?
   @objc deinit
 }
 public enum Blockchain : Swift::UInt32, Swift::CaseIterable {
@@ -5175,8 +5175,8 @@ extension WalletCore::TW_EOS_Proto_SigningOutput : WalletCoreSwiftProtobuf::Mess
   }
 }
 @_hasMissingDesignatedInitializers final public class Eip7702 {
-  public static func getAuthorizationHash(chainId: Foundation::Data, contractAddress: Swift::String, nonce: Foundation::Data) -> Foundation::Data?
   public static func signAuthorization(chainId: Foundation::Data, contractAddress: Swift::String, nonce: Foundation::Data, privateKey: Swift::String) -> Swift::String?
+  public static func getAuthorizationHash(chainId: Foundation::Data, contractAddress: Swift::String, nonce: Foundation::Data) -> Foundation::Data?
   @objc deinit
 }
 public typealias EthereumTransaction = WalletCore::TW_Ethereum_Proto_Transaction
@@ -5759,10 +5759,10 @@ extension WalletCore::TW_Ethereum_Proto_MessageVerifyingInput : WalletCoreSwiftP
   }
 }
 @_hasMissingDesignatedInitializers final public class Ethereum {
-  public static func eip1014Create2Address(from: Swift::String, salt: Foundation::Data, initCodeHash: Foundation::Data) -> Swift::String?
-  public static func eip1967ProxyInitCode(logicAddress: Swift::String, data: Foundation::Data) -> Foundation::Data?
   public static func addressChecksummed(address: Swift::String) -> Swift::String?
   public static func eip2645GetPath(ethAddress: Swift::String, layer: Swift::String, application: Swift::String, index: Swift::String) -> Swift::String?
+  public static func eip1014Create2Address(from: Swift::String, salt: Foundation::Data, initCodeHash: Foundation::Data) -> Swift::String?
+  public static func eip1967ProxyInitCode(logicAddress: Swift::String, data: Foundation::Data) -> Foundation::Data?
   @objc deinit
 }
 public typealias EthereumAbiBoolType = WalletCore::TW_EthereumAbi_Proto_BoolType
@@ -15091,7 +15091,7 @@ extension WalletCore::TW_Tezos_Proto_DelegationOperationData : WalletCoreSwiftPr
 public struct TezosMessageSigner {
   public static func formatMessage(message: Swift::String, url: Swift::String) -> Swift::String
   public static func inputToPayload(message: Swift::String) -> Swift::String
-  public static func signMessage(privateKey: WalletCore::PrivateKey, message: Swift::String) -> Swift::String
+  public static func signMessage(privateKey: WalletCore::PrivateKey, message: Swift::String) -> Swift::String?
   public static func verifyMessage(pubKey: WalletCore::PublicKey, message: Swift::String, signature: Swift::String) -> Swift::Bool
 }
 public typealias TheOpenNetworkTransfer = WalletCore::TW_TheOpenNetwork_Proto_Transfer
