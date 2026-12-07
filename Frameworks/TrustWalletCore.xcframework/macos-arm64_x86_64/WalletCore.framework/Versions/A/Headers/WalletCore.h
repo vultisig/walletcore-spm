@@ -74,6 +74,7 @@ FOUNDATION_EXPORT const unsigned char WalletCoreVersionString[];
 #include "TWPurpose.h"
 #include "TWSegwitAddress.h"
 #include "TWSolanaAddress.h"
+#include "TWSolanaMessageSigner.h"
 #include "TWSolanaTransaction.h"
 #include "TWStarkExMessageSigner.h"
 #include "TWStarkWare.h"

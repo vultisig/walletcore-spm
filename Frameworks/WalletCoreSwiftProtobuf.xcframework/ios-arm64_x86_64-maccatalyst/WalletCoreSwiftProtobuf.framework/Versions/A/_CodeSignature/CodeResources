@@ -6,11 +6,11 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		Hzpa00XRW8xF+pgJHpU5/I0Vjt0=
+		2PgfAoarOsH5U1w6nzDV1x2Jzv4=
 		</data>
 		<key>Resources/WalletCoreSwiftProtobuf.bundle/Contents/Info.plist</key>
 		<data>
-		sUocgV4SzwJQqk5NVoNEnG2Awu4=
+		ivFwHsT+FlwmWt5EcnNzjOBn5Rs=
 		</data>
 		<key>Resources/WalletCoreSwiftProtobuf.bundle/Contents/Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -23,7 +23,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			n+dDG3fCsrp4JYyjohpGCwqCwJbrxfoiLSSIt81fqpo=
+			xrVc9lJ2eRLEr5jnQtkD3lQz6CmPVrpc3gnTleLBZGc=
 			</data>
 		</dict>
 		<key>Headers/WalletCoreSwiftProtobuf-iOS-umbrella.h</key>
@@ -44,21 +44,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ls4by1twnbpjMWpTpOsynnvUGNpvkVPFjSBoX5tE3pI=
+			OsPBl9PWtHcjB8dBhSq3JNNmYRCnRjBhX68r7pCrol8=
 			</data>
 		</dict>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/arm64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			75sWnP5So6PDg8SZpztWNUvNIkMXzxuH4xhdbbCZ8/A=
+			zyTWmRzQjLd85Rtp7x3tD78dyQJJcdsBnVL4D20JjIo=
 			</data>
 		</dict>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/arm64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ls4by1twnbpjMWpTpOsynnvUGNpvkVPFjSBoX5tE3pI=
+			OsPBl9PWtHcjB8dBhSq3JNNmYRCnRjBhX68r7pCrol8=
 			</data>
 		</dict>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/x86_64-apple-ios-macabi.abi.json</key>
@@ -72,21 +72,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			E2P0Hmv5unmn8Vtl7UyZBEFiaQypaHpSNjaQyJGH3M0=
+			P/50HOWo1e51jlE0U1SDjHd/lJdKsgk8etddYtCm4qo=
 			</data>
 		</dict>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3Kc/jQTRzC8P+dfcw3HuVWDpiTICl7P2cuhw9j/X2/A=
+			F0uTqD8VqySIx1rDDjK5lQL232NP71DFSsR+KeUkr3k=
 			</data>
 		</dict>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/x86_64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			E2P0Hmv5unmn8Vtl7UyZBEFiaQypaHpSNjaQyJGH3M0=
+			P/50HOWo1e51jlE0U1SDjHd/lJdKsgk8etddYtCm4qo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -100,14 +100,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c7CRwsvnq3V93A2meVJAg/zq1vRKnrKAzAktFco2H3I=
+			x/bAA2ysmaHzX0w/OSQ86UsJX0c2vg+d35or4Kt2tGM=
 			</data>
 		</dict>
 		<key>Resources/WalletCoreSwiftProtobuf.bundle/Contents/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ffRO4X2ymGrSmLL6OEY1R/YGkhfay/lmo8RN4MmUU64=
+			kUAti7GxKVTc23WKTkXSLU8EbLbkL/shQDSgTFmJIKI=
 			</data>
 		</dict>
 		<key>Resources/WalletCoreSwiftProtobuf.bundle/Contents/Resources/PrivacyInfo.xcprivacy</key>

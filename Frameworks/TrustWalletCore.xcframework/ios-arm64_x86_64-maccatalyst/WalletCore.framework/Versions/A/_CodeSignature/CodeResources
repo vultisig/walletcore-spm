@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		LdEyiSV/gbDIYOscU2vHZBBYY1g=
+		SbABMprTXg4ljTh4CqcePFKzTFY=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -43,7 +43,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zMV14dpVp+VGEzD+7jdBszjZBv7XlnH0OFWjdFWUB6g=
+			WcXhEpUbvCd5Zoeznp+vfFc5BJLgsDJvSSLUalewtfQ=
 			</data>
 		</dict>
 		<key>Headers/TWAsnParser.h</key>
@@ -232,7 +232,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y9hzfYG6EacJgwlazWFJZrjsCx00cqXW1qDFxHNQ2WU=
+			NgDTcqJ7ZoI+nr5RGNhP8YVkECCWoDMtXxR8Fvym7qI=
 			</data>
 		</dict>
 		<key>Headers/TWEthereum.h</key>
@@ -274,7 +274,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JWWY7/6VJmq5NzvqVx9JxBFUwxaLiJTY80SOn/Rh/5M=
+			hbpaqyDj2PjhV/6vTcSVdjJiGp/PBsNSksYTMNVQgZg=
 			</data>
 		</dict>
 		<key>Headers/TWEthereumRlp.h</key>
@@ -438,11 +438,18 @@
 			fBl0ajsmzolwV/MCQLg523yoQ7g5fqAf2SJsroCQ6w0=
 			</data>
 		</dict>
+		<key>Headers/TWSolanaMessageSigner.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			jmDp/+sqXZQQF0cBs9mNDm2XhR19u9erTLkZSd6reW4=
+			</data>
+		</dict>
 		<key>Headers/TWSolanaTransaction.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NcxPmKBc8EMPDBnwx9AKaU3QntVQJ/38yPDmke+ehfQ=
+			HclLBBXth0dzY3c/5uPdhySL987OkI7eHE+rg2gXxwY=
 			</data>
 		</dict>
 		<key>Headers/TWStarkExMessageSigner.h</key>
@@ -540,7 +547,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RtVs2qGSCjobbpGupyxmTXpzv56SzhLj13fvd9hhZF8=
+			4kXKgzGvr4CZtAX5Y/XNBvTObuwZrPWjeW1t6alM8J8=
 			</data>
 		</dict>
 		<key>Headers/TWTransactionCompiler.h</key>
@@ -596,70 +603,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VG+v3vNMJKw8xjaosa1fJfHynvIAlNLfJ9cJRCfohbo=
+			GyWnqaJowSZ3wrIjlofxbSfvxPsp2t9S/RU9HeTvUjE=
 			</data>
 		</dict>
 		<key>Headers/WalletCore.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			romYAfJunI8pwRrSY9it4Yz8GeaWNiiHPb02rqhXmrQ=
+			S3TYVwIGHUHO94MEHViO9smzlYoY+MIw0aUZOR7l3Dc=
 			</data>
 		</dict>
 		<key>Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XE+1SCuk1GYklXTfMf9GpDzX99MOi16R/J8Vg7Psil0=
+			dzMOeo1Kq3EzTH9gG9XCfFEoMAcw1HH2LfLXr4LKqHo=
 			</data>
 		</dict>
 		<key>Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EucdFyVj4ueT/Uul6m4IH8L9sLnHpZ83xzGkeOzqvq4=
+			sQN3eYqQ0XRgYJ0i1H5BlxLjp0x6EH04og1giPNSp6k=
 			</data>
 		</dict>
 		<key>Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HvOd/ThDOcpkLqq0fqy43vPTKeIKANnojnBvG1y6U24=
+			et0fPep9v6JDLaW1LbIFmWAVeCOGSHkhmc3acaNY+tE=
 			</data>
 		</dict>
 		<key>Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EucdFyVj4ueT/Uul6m4IH8L9sLnHpZ83xzGkeOzqvq4=
+			sQN3eYqQ0XRgYJ0i1H5BlxLjp0x6EH04og1giPNSp6k=
 			</data>
 		</dict>
 		<key>Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XE+1SCuk1GYklXTfMf9GpDzX99MOi16R/J8Vg7Psil0=
+			dzMOeo1Kq3EzTH9gG9XCfFEoMAcw1HH2LfLXr4LKqHo=
 			</data>
 		</dict>
 		<key>Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Yxop9RYp99tDdKxAV4AHNMTAnxMRBhVqnPiwFczYST8=
+			fBAQkHkTZTm1Xpfbfq8cp7Hyd7dZYqS3VNgSD01ZcBI=
 			</data>
 		</dict>
 		<key>Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OedKawdyLfSCvcmClQn32V03WnW93DmPGOpVhdD4bWQ=
+			GK8CF1Kq2LUFCjRX7IIw8fECKiw9ZfENapnwhwCCOCU=
 			</data>
 		</dict>
 		<key>Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Yxop9RYp99tDdKxAV4AHNMTAnxMRBhVqnPiwFczYST8=
+			fBAQkHkTZTm1Xpfbfq8cp7Hyd7dZYqS3VNgSD01ZcBI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -673,7 +680,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SOqqvEQFVhlmPg4X0Ma0YKx/yl7wDLg2fK3i5j80eyA=
+			Prr80pdGPKhEWjz2GMRP1YUGicrfdauFvmMUQWRr4Fs=
 			</data>
 		</dict>
 	</dict>
