@@ -10135,6 +10135,56 @@
           },
           {
             "kind": "Function",
+            "name": "nativeSignWithPrivateKey",
+            "printedName": "nativeSignWithPrivateKey(data:coin:key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CoinType",
+                "printedName": "WalletCore.CoinType",
+                "usr": "s:10WalletCore8CoinTypeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PrivateKey",
+                "printedName": "WalletCore.PrivateKey",
+                "usr": "s:10WalletCore10PrivateKeyC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10WalletCore9AnySignerC24nativeSignWithPrivateKey4data4coin3key10Foundation4DataVSgAJ_AA8CoinTypeOAA0hI0CtFZ",
+            "mangledName": "$s10WalletCore9AnySignerC24nativeSignWithPrivateKey4data4coin3key10Foundation4DataVSgAJ_AA8CoinTypeOAA0hI0CtFZ",
+            "moduleName": "WalletCore",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "supportsJSON",
             "printedName": "supportsJSON(coin:)",
             "children": [
@@ -217479,6 +217529,140 @@
             "declKind": "Func",
             "usr": "s:10WalletCore21EthereumMessageSignerV04signD6Eip15510privateKey7message7chainIdSSAA07PrivateI0C_SSs5Int32VtFZ",
             "mangledName": "$s10WalletCore21EthereumMessageSignerV04signD6Eip15510privateKey7message7chainIdSSAA07PrivateI0C_SSs5Int32VtFZ",
+            "moduleName": "WalletCore",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "signBizUserOpHash",
+            "printedName": "signBizUserOpHash(privateKey:chainId:codeAddress:codeName:codeVersion:typeHash:domainSeparatorHash:userOpHash:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PrivateKey",
+                "printedName": "WalletCore.PrivateKey",
+                "usr": "s:10WalletCore10PrivateKeyC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10WalletCore21EthereumMessageSignerV17signBizUserOpHash10privateKey7chainId11codeAddress0O4Name0O7Version04typeJ0015domainSeparatorJ004useriJ010Foundation4DataVSgAA07PrivateL0C_AOS6StFZ",
+            "mangledName": "$s10WalletCore21EthereumMessageSignerV17signBizUserOpHash10privateKey7chainId11codeAddress0O4Name0O7Version04typeJ0015domainSeparatorJ004useriJ010Foundation4DataVSgAA07PrivateL0C_AOS6StFZ",
+            "moduleName": "WalletCore",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "signEip7702Authorization",
+            "printedName": "signEip7702Authorization(privateKey:chainId:contractAddress:nonce:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PrivateKey",
+                "printedName": "WalletCore.PrivateKey",
+                "usr": "s:10WalletCore10PrivateKeyC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10WalletCore21EthereumMessageSignerV24signEip7702Authorization10privateKey7chainId15contractAddress5nonceSSSgAA07PrivateJ0C_10Foundation4DataVSSANtFZ",
+            "mangledName": "$s10WalletCore21EthereumMessageSignerV24signEip7702Authorization10privateKey7chainId15contractAddress5nonceSSSgAA07PrivateJ0C_10Foundation4DataVSSANtFZ",
             "moduleName": "WalletCore",
             "static": true,
             "declAttributes": [
@@ -458127,9 +458311,323 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "SolanaMessageSigner",
+        "printedName": "SolanaMessageSigner",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "signMessage",
+            "printedName": "signMessage(privateKey:message:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PrivateKey",
+                "printedName": "WalletCore.PrivateKey",
+                "usr": "s:10WalletCore10PrivateKeyC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10WalletCore19SolanaMessageSignerV04signD010privateKey7message10Foundation4DataVSgAA07PrivateH0C_AItFZ",
+            "mangledName": "$s10WalletCore19SolanaMessageSignerV04signD010privateKey7message10Foundation4DataVSgAA07PrivateH0C_AItFZ",
+            "moduleName": "WalletCore",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:10WalletCore19SolanaMessageSignerV",
+        "mangledName": "$s10WalletCore19SolanaMessageSignerV",
+        "moduleName": "WalletCore",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "WalletCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "SolanaTransaction",
         "printedName": "SolanaTransaction",
         "children": [
+          {
+            "kind": "Function",
+            "name": "setComputeUnitPrice",
+            "printedName": "setComputeUnitPrice(encodedTx:price:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10WalletCore17SolanaTransactionC19setComputeUnitPrice9encodedTx5priceSSSgSS_SStFZ",
+            "mangledName": "$s10WalletCore17SolanaTransactionC19setComputeUnitPrice9encodedTx5priceSSSgSS_SStFZ",
+            "moduleName": "WalletCore",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "insertTransferInstruction",
+            "printedName": "insertTransferInstruction(encodedTx:insertAt:from:to:lamports:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int32",
+                "printedName": "Swift.Int32",
+                "usr": "s:s5Int32V"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10WalletCore17SolanaTransactionC25insertTransferInstruction9encodedTx0E2At4from2to8lamportsSSSgSS_s5Int32VS3StFZ",
+            "mangledName": "$s10WalletCore17SolanaTransactionC25insertTransferInstruction9encodedTx0E2At4from2to8lamportsSSSgSS_s5Int32VS3StFZ",
+            "moduleName": "WalletCore",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setFeePayer",
+            "printedName": "setFeePayer(encodedTx:feePayer:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10WalletCore17SolanaTransactionC11setFeePayer9encodedTx03feeG0SSSgSS_SStFZ",
+            "mangledName": "$s10WalletCore17SolanaTransactionC11setFeePayer9encodedTx03feeG0SSSgSS_SStFZ",
+            "moduleName": "WalletCore",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "insertInstruction",
+            "printedName": "insertInstruction(encodedTx:insertAt:instruction:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int32",
+                "printedName": "Swift.Int32",
+                "usr": "s:s5Int32V"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10WalletCore17SolanaTransactionC17insertInstruction9encodedTx0E2At11instructionSSSgSS_s5Int32VSStFZ",
+            "mangledName": "$s10WalletCore17SolanaTransactionC17insertInstruction9encodedTx0E2At11instructionSSSgSS_s5Int32VSStFZ",
+            "moduleName": "WalletCore",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isTransactionMessage",
+            "printedName": "isTransactionMessage(message:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10WalletCore17SolanaTransactionC02isD7Message7messageSb10Foundation4DataV_tFZ",
+            "mangledName": "$s10WalletCore17SolanaTransactionC02isD7Message7messageSb10Foundation4DataV_tFZ",
+            "moduleName": "WalletCore",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
           {
             "kind": "Function",
             "name": "updateBlockhashAndSign",
@@ -458258,50 +458756,6 @@
           },
           {
             "kind": "Function",
-            "name": "setComputeUnitPrice",
-            "printedName": "setComputeUnitPrice(encodedTx:price:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10WalletCore17SolanaTransactionC19setComputeUnitPrice9encodedTx5priceSSSgSS_SStFZ",
-            "mangledName": "$s10WalletCore17SolanaTransactionC19setComputeUnitPrice9encodedTx5priceSSSgSS_SStFZ",
-            "moduleName": "WalletCore",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "setComputeUnitLimit",
             "printedName": "setComputeUnitLimit(encodedTx:limit:)",
             "children": [
@@ -458335,162 +458789,6 @@
             "declKind": "Func",
             "usr": "s:10WalletCore17SolanaTransactionC19setComputeUnitLimit9encodedTx5limitSSSgSS_SStFZ",
             "mangledName": "$s10WalletCore17SolanaTransactionC19setComputeUnitLimit9encodedTx5limitSSSgSS_SStFZ",
-            "moduleName": "WalletCore",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setFeePayer",
-            "printedName": "setFeePayer(encodedTx:feePayer:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10WalletCore17SolanaTransactionC11setFeePayer9encodedTx03feeG0SSSgSS_SStFZ",
-            "mangledName": "$s10WalletCore17SolanaTransactionC11setFeePayer9encodedTx03feeG0SSSgSS_SStFZ",
-            "moduleName": "WalletCore",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "insertInstruction",
-            "printedName": "insertInstruction(encodedTx:insertAt:instruction:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Int32",
-                "printedName": "Swift.Int32",
-                "usr": "s:s5Int32V"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10WalletCore17SolanaTransactionC17insertInstruction9encodedTx0E2At11instructionSSSgSS_s5Int32VSStFZ",
-            "mangledName": "$s10WalletCore17SolanaTransactionC17insertInstruction9encodedTx0E2At11instructionSSSgSS_s5Int32VSStFZ",
-            "moduleName": "WalletCore",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "insertTransferInstruction",
-            "printedName": "insertTransferInstruction(encodedTx:insertAt:from:to:lamports:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Int32",
-                "printedName": "Swift.Int32",
-                "usr": "s:s5Int32V"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10WalletCore17SolanaTransactionC25insertTransferInstruction9encodedTx0E2At4from2to8lamportsSSSgSS_s5Int32VS3StFZ",
-            "mangledName": "$s10WalletCore17SolanaTransactionC25insertTransferInstruction9encodedTx0E2At4from2to8lamportsSSSgSS_s5Int32VS3StFZ",
             "moduleName": "WalletCore",
             "static": true,
             "declAttributes": [
@@ -502322,9 +502620,17 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -502340,8 +502646,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:10WalletCore18TezosMessageSignerV04signD010privateKey7messageSSAA07PrivateH0C_SStFZ",
-            "mangledName": "$s10WalletCore18TezosMessageSignerV04signD010privateKey7messageSSAA07PrivateH0C_SStFZ",
+            "usr": "s:10WalletCore18TezosMessageSignerV04signD010privateKey7messageSSSgAA07PrivateH0C_SStFZ",
+            "mangledName": "$s10WalletCore18TezosMessageSignerV04signD010privateKey7messageSSSgAA07PrivateH0C_SStFZ",
             "moduleName": "WalletCore",
             "static": true,
             "declAttributes": [

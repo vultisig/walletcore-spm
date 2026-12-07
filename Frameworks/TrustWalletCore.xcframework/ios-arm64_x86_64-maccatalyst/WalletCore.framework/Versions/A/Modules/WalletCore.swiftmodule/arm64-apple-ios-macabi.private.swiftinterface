@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
 // swift-module-flags: -target arm64-apple-ios15.0-macabi -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name WalletCore
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
 import Foundation
 import Swift
 @_exported import WalletCore
@@ -293,6 +293,7 @@ public typealias SigningOutput = WalletCoreSwiftProtobuf::Message
 @_hasMissingDesignatedInitializers final public class AnySigner {
   public static func sign<SigningOutput>(input: any WalletCoreSwiftProtobuf::Message, coin: WalletCore::CoinType) -> SigningOutput where SigningOutput : WalletCoreSwiftProtobuf::Message
   public static func nativeSign(data: Foundation::Data, coin: WalletCore::CoinType) -> Foundation::Data
+  public static func nativeSignWithPrivateKey(data: Foundation::Data, coin: WalletCore::CoinType, key: WalletCore::PrivateKey) -> Foundation::Data?
   public static func supportsJSON(coin: WalletCore::CoinType) -> Swift::Bool
   public static func signJSON(_ json: Swift::String, key: Foundation::Data, coin: WalletCore::CoinType) -> Swift::String
   public static func plan<TransactionPlan>(input: any WalletCoreSwiftProtobuf::Message, coin: WalletCore::CoinType) -> TransactionPlan where TransactionPlan : WalletCoreSwiftProtobuf::Message
@@ -6555,6 +6556,8 @@ public struct EthereumMessageSigner {
   public static func signMessage(privateKey: WalletCore::PrivateKey, message: Swift::String) -> Swift::String
   public static func signMessageImmutableX(privateKey: WalletCore::PrivateKey, message: Swift::String) -> Swift::String
   public static func signMessageEip155(privateKey: WalletCore::PrivateKey, message: Swift::String, chainId: Swift::Int32) -> Swift::String
+  public static func signBizUserOpHash(privateKey: WalletCore::PrivateKey, chainId: Foundation::Data, codeAddress: Swift::String, codeName: Swift::String, codeVersion: Swift::String, typeHash: Swift::String, domainSeparatorHash: Swift::String, userOpHash: Swift::String) -> Foundation::Data?
+  public static func signEip7702Authorization(privateKey: WalletCore::PrivateKey, chainId: Foundation::Data, contractAddress: Swift::String, nonce: Foundation::Data) -> Swift::String?
   public static func verifyMessage(pubKey: WalletCore::PublicKey, message: Swift::String, signature: Swift::String) -> Swift::Bool
 }
 public typealias EthereumRlpRlpList = WalletCore::TW_EthereumRlp_Proto_RlpList
@@ -13704,15 +13707,19 @@ extension WalletCore::TW_Solana_Proto_MessageVerifyingInput : WalletCoreSwiftPro
   final public func defaultTokenAddress(tokenMintAddress: Swift::String) -> Swift::String?
   final public func token2022Address(tokenMintAddress: Swift::String) -> Swift::String?
 }
+public struct SolanaMessageSigner {
+  public static func signMessage(privateKey: WalletCore::PrivateKey, message: Foundation::Data) -> Foundation::Data?
+}
 @_hasMissingDesignatedInitializers final public class SolanaTransaction {
+  public static func setComputeUnitPrice(encodedTx: Swift::String, price: Swift::String) -> Swift::String?
+  public static func insertTransferInstruction(encodedTx: Swift::String, insertAt: Swift::Int32, from: Swift::String, to: Swift::String, lamports: Swift::String) -> Swift::String?
+  public static func setFeePayer(encodedTx: Swift::String, feePayer: Swift::String) -> Swift::String?
+  public static func insertInstruction(encodedTx: Swift::String, insertAt: Swift::Int32, instruction: Swift::String) -> Swift::String?
+  public static func isTransactionMessage(message: Foundation::Data) -> Swift::Bool
   public static func updateBlockhashAndSign(encodedTx: Swift::String, recentBlockhash: Swift::String, privateKeys: WalletCore::DataVector) -> Foundation::Data?
   public static func getComputeUnitPrice(encodedTx: Swift::String) -> Swift::String?
   public static func getComputeUnitLimit(encodedTx: Swift::String) -> Swift::String?
-  public static func setComputeUnitPrice(encodedTx: Swift::String, price: Swift::String) -> Swift::String?
   public static func setComputeUnitLimit(encodedTx: Swift::String, limit: Swift::String) -> Swift::String?
-  public static func setFeePayer(encodedTx: Swift::String, feePayer: Swift::String) -> Swift::String?
-  public static func insertInstruction(encodedTx: Swift::String, insertAt: Swift::Int32, instruction: Swift::String) -> Swift::String?
-  public static func insertTransferInstruction(encodedTx: Swift::String, insertAt: Swift::Int32, from: Swift::String, to: Swift::String, lamports: Swift::String) -> Swift::String?
   @objc deinit
 }
 public struct StarkExMessageSigner {
@@ -15091,7 +15098,7 @@ extension WalletCore::TW_Tezos_Proto_DelegationOperationData : WalletCoreSwiftPr
 public struct TezosMessageSigner {
   public static func formatMessage(message: Swift::String, url: Swift::String) -> Swift::String
   public static func inputToPayload(message: Swift::String) -> Swift::String
-  public static func signMessage(privateKey: WalletCore::PrivateKey, message: Swift::String) -> Swift::String
+  public static func signMessage(privateKey: WalletCore::PrivateKey, message: Swift::String) -> Swift::String?
   public static func verifyMessage(pubKey: WalletCore::PublicKey, message: Swift::String, signature: Swift::String) -> Swift::Bool
 }
 public typealias TheOpenNetworkTransfer = WalletCore::TW_TheOpenNetwork_Proto_Transfer

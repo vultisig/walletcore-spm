@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/WalletCoreSwiftProtobuf-Swift.h</key>
 		<data>
-		Gtjxu6FefeBVzJ0o1wCUVwUuStg=
+		IyUtj6Bw4QAjGFe3PKJsL3XWN5A=
 		</data>
 		<key>Headers/WalletCoreSwiftProtobuf-iOS-umbrella.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		eIhxPXkHsORGyLN/7kIrOzWeizs=
+		nIl3uiu+FTJUjHtw+csrXvAyhEQ=
 		</data>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -22,15 +22,15 @@
 		</data>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		BdX4SYh8kECd5NQt69+5Fai0zD4=
+		lNbH4PVmmkreR7/Y8NBsNB9hBTM=
 		</data>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		dwMj5aNT4xmHbZAbM6zWhWXI3ms=
+		X6nESmWQ45bgDDpiT2Vibexgxfw=
 		</data>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		BdX4SYh8kECd5NQt69+5Fai0zD4=
+		lNbH4PVmmkreR7/Y8NBsNB9hBTM=
 		</data>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -38,15 +38,15 @@
 		</data>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		1DY3UeoWYKaxcLCr+JP2zpEXU6I=
+		R1BuffxUbnL2pAvSlPRyY4Z/gJk=
 		</data>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		rBMhg83wIyVzdcbvwfYKMPWZuKk=
+		kB4OejRJo9vm7WQfX9hoA3drM/E=
 		</data>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		1DY3UeoWYKaxcLCr+JP2zpEXU6I=
+		R1BuffxUbnL2pAvSlPRyY4Z/gJk=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>WalletCoreSwiftProtobuf.bundle/Info.plist</key>
 		<data>
-		Qx/1u02HjGV/VgYeOXjAg0ekVIw=
+		vflnkNDttJdFsDr0KeSs+JwrqMI=
 		</data>
 		<key>WalletCoreSwiftProtobuf.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			n+dDG3fCsrp4JYyjohpGCwqCwJbrxfoiLSSIt81fqpo=
+			xrVc9lJ2eRLEr5jnQtkD3lQz6CmPVrpc3gnTleLBZGc=
 			</data>
 		</dict>
 		<key>Headers/WalletCoreSwiftProtobuf-iOS-umbrella.h</key>
@@ -88,21 +88,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gOwwPI3KpweF6OE8JqOAsOktRgeVyiyoON5208gXflg=
+			LFbLduVJq6LjnJgIrEA0OAiKPWfWwXjQq52roy5i97c=
 			</data>
 		</dict>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xEzEjG5XOZX6RzbsRgdhJpTH1GNT/h4d7PAYX6q4p+o=
+			2hcSEBdLvWPZo8cV2epn0WT4KHO6sDSW4V1AxNfHf28=
 			</data>
 		</dict>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gOwwPI3KpweF6OE8JqOAsOktRgeVyiyoON5208gXflg=
+			LFbLduVJq6LjnJgIrEA0OAiKPWfWwXjQq52roy5i97c=
 			</data>
 		</dict>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -116,21 +116,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			U+7WtIP5lh1JF65v4c0GMTalLco//SQnM1jGFBzXCAQ=
+			iq8vUk6e8HO/KYQcvZEmh94EN5Rg6hGrSK0MJDgNlFM=
 			</data>
 		</dict>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wA1UD8BoV44XokurqRl5SLx1c6XxYB5zguyhp1/xON4=
+			jTMSauiOXuRKiLjkrdii9jj+PCcyJVDk6VOkr2ke/Ig=
 			</data>
 		</dict>
 		<key>Modules/WalletCoreSwiftProtobuf.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			U+7WtIP5lh1JF65v4c0GMTalLco//SQnM1jGFBzXCAQ=
+			iq8vUk6e8HO/KYQcvZEmh94EN5Rg6hGrSK0MJDgNlFM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OgosAHD101tWgbCeTbfn2LYPnP4OdkbUdzm3i0DuDok=
+			uadNqFkImhKePJ5GKZX8/Y01VnnTHQ9cp+Fv4XPFGDc=
 			</data>
 		</dict>
 		<key>WalletCoreSwiftProtobuf.bundle/PrivacyInfo.xcprivacy</key>

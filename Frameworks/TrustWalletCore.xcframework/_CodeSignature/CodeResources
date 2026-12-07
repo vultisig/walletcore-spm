@@ -22,7 +22,7 @@
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/TWAnySigner.h</key>
 		<data>
-		Ny0fP5B+kR2bk+zBIes+xHYA9FI=
+		f6j+Td6hvY1FlzlK0m/o8yvFUTQ=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/TWAsnParser.h</key>
 		<data>
@@ -130,7 +130,7 @@
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/TWEip7702.h</key>
 		<data>
-		6oLndXMYacisJZ0z9t5qK6M1TlQ=
+		PCDs00uEEsavKXGJcvHc8kF+OjY=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/TWEthereum.h</key>
 		<data>
@@ -154,7 +154,7 @@
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/TWEthereumMessageSigner.h</key>
 		<data>
-		7SCtRDV8sG4zkrj5safjw1tF5Zk=
+		+qoOxHrZvZ0n6OcNxEkLPRSBZaA=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/TWEthereumRlp.h</key>
 		<data>
@@ -248,9 +248,13 @@
 		<data>
 		NTB7l2cHQX3gRpFm0hoFXYV37PI=
 		</data>
+		<key>ios-arm64/WalletCore.framework/Headers/TWSolanaMessageSigner.h</key>
+		<data>
+		rVoBBAeiobPJAU1AXDfw5xE122Q=
+		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/TWSolanaTransaction.h</key>
 		<data>
-		BnoF+2IRslOjNBlMryMUr+6Wkrc=
+		b/yFVdw8TkLW/A2meN5dODoOB00=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/TWStarkExMessageSigner.h</key>
 		<data>
@@ -306,7 +310,7 @@
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/TWTezosMessageSigner.h</key>
 		<data>
-		PVpCHpXzx8xfYz+R3hP/FSoDtGI=
+		0+Xa5erFIcwK/PZE9iQBfiee+BI=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/TWTransactionCompiler.h</key>
 		<data>
@@ -338,31 +342,31 @@
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/WalletCore-Swift.h</key>
 		<data>
-		8QTmDGUkWPy7RK97I8cGmWEeAfg=
+		7Nc8KHDhDXBrCCYNaqVWh2IH/nE=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Headers/WalletCore.h</key>
 		<data>
-		Q1zqVjmQajrNCYdWHdILAs+T3sM=
+		t7S4w9frFzc+BtwHrUUFxxfi/W8=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Info.plist</key>
 		<data>
-		LXg0GBlej5W3XiI2gWZpryVbuVQ=
+		EKsrDUB+lrmyMOWyihosj1tGNhM=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		mzNUfQAFr4nPlUcatpoxb+jIQIo=
+		JpeVLDgatv+rqaCzS2rRWzyHMns=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		LJar3SLb968vcjh2U9TBPRDdG0M=
+		DPHkN899yF3WAimqhRcJnQd+tD4=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		HZGq66VPnNkw/YguDoqeZ+18PgA=
+		G48Mwcx+Au0q8nCsPqAQfKe7PNY=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		LJar3SLb968vcjh2U9TBPRDdG0M=
+		DPHkN899yF3WAimqhRcJnQd+tD4=
 		</data>
 		<key>ios-arm64/WalletCore.framework/Modules/module.modulemap</key>
 		<data>
@@ -370,11 +374,11 @@
 		</data>
 		<key>ios-arm64/WalletCore.framework/WalletCore</key>
 		<data>
-		V3trTuaDMFX+Sz5Ag1yVH7VqW2s=
+		hpnYOR3aynggNYA1cnuKcDT8FCY=
 		</data>
 		<key>ios-arm64/WalletCore.framework/_CodeSignature/CodeResources</key>
 		<data>
-		oeNnfEZS51c4J1yNqDbnFj4Q37w=
+		QqNForsfrYfB0HWhoZp1NmI5zis=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWAES.h</key>
 		<data>
@@ -394,7 +398,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWAnySigner.h</key>
 		<data>
-		Ny0fP5B+kR2bk+zBIes+xHYA9FI=
+		f6j+Td6hvY1FlzlK0m/o8yvFUTQ=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWAsnParser.h</key>
 		<data>
@@ -502,7 +506,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWEip7702.h</key>
 		<data>
-		6oLndXMYacisJZ0z9t5qK6M1TlQ=
+		PCDs00uEEsavKXGJcvHc8kF+OjY=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWEthereum.h</key>
 		<data>
@@ -526,7 +530,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWEthereumMessageSigner.h</key>
 		<data>
-		7SCtRDV8sG4zkrj5safjw1tF5Zk=
+		+qoOxHrZvZ0n6OcNxEkLPRSBZaA=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWEthereumRlp.h</key>
 		<data>
@@ -620,9 +624,13 @@
 		<data>
 		NTB7l2cHQX3gRpFm0hoFXYV37PI=
 		</data>
+		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWSolanaMessageSigner.h</key>
+		<data>
+		rVoBBAeiobPJAU1AXDfw5xE122Q=
+		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWSolanaTransaction.h</key>
 		<data>
-		BnoF+2IRslOjNBlMryMUr+6Wkrc=
+		b/yFVdw8TkLW/A2meN5dODoOB00=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWStarkExMessageSigner.h</key>
 		<data>
@@ -678,7 +686,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWTezosMessageSigner.h</key>
 		<data>
-		PVpCHpXzx8xfYz+R3hP/FSoDtGI=
+		0+Xa5erFIcwK/PZE9iQBfiee+BI=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWTransactionCompiler.h</key>
 		<data>
@@ -710,43 +718,43 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/WalletCore-Swift.h</key>
 		<data>
-		XMIGbfqhySnh/XtBs/B8Ir+pVrQ=
+		vDU5xiBojS1jLjfw5yZ/ca141OQ=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/WalletCore.h</key>
 		<data>
-		Q1zqVjmQajrNCYdWHdILAs+T3sM=
+		t7S4w9frFzc+BtwHrUUFxxfi/W8=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.abi.json</key>
 		<data>
-		mzNUfQAFr4nPlUcatpoxb+jIQIo=
+		JpeVLDgatv+rqaCzS2rRWzyHMns=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.private.swiftinterface</key>
 		<data>
-		GfVPeqeh5bekEuQauWwNgHu/ICk=
+		s9WPVizY3mIswjJz7psUklj7MuM=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.swiftdoc</key>
 		<data>
-		GD0sti3Gy4KCLfiuDb/w7Yn+c4w=
+		+85wusoI6sc9d7aNM0OMTCHu8PQ=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.swiftinterface</key>
 		<data>
-		GfVPeqeh5bekEuQauWwNgHu/ICk=
+		s9WPVizY3mIswjJz7psUklj7MuM=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.abi.json</key>
 		<data>
-		mzNUfQAFr4nPlUcatpoxb+jIQIo=
+		JpeVLDgatv+rqaCzS2rRWzyHMns=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.private.swiftinterface</key>
 		<data>
-		WpgntG5a6xlIGaw8UJpj7In48aU=
+		tL1owHKkS2NvIec5s+bPwj+D+LY=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
 		<data>
-		dclw+BB7DCvkvRBr4mz9qqiya/Y=
+		zuwe+QDKPD8OM5B3U8lf5HuGk4Y=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.swiftinterface</key>
 		<data>
-		WpgntG5a6xlIGaw8UJpj7In48aU=
+		tL1owHKkS2NvIec5s+bPwj+D+LY=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/module.modulemap</key>
 		<data>
@@ -754,15 +762,15 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Resources/Info.plist</key>
 		<data>
-		LdEyiSV/gbDIYOscU2vHZBBYY1g=
+		SbABMprTXg4ljTh4CqcePFKzTFY=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/WalletCore</key>
 		<data>
-		8DnWNL/raG3R/2Ibp/5xClrjWQM=
+		1aB7sw6PeHLye3yM2h4303C2WUQ=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<data>
-		IQqzR6ZYkX5tcgDW4vDwSnpEKMs=
+		qQ/v8oRctVs4RMLPH4TX+o95V4U=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWAES.h</key>
 		<data>
@@ -782,7 +790,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWAnySigner.h</key>
 		<data>
-		Ny0fP5B+kR2bk+zBIes+xHYA9FI=
+		f6j+Td6hvY1FlzlK0m/o8yvFUTQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWAsnParser.h</key>
 		<data>
@@ -890,7 +898,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWEip7702.h</key>
 		<data>
-		6oLndXMYacisJZ0z9t5qK6M1TlQ=
+		PCDs00uEEsavKXGJcvHc8kF+OjY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWEthereum.h</key>
 		<data>
@@ -914,7 +922,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWEthereumMessageSigner.h</key>
 		<data>
-		7SCtRDV8sG4zkrj5safjw1tF5Zk=
+		+qoOxHrZvZ0n6OcNxEkLPRSBZaA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWEthereumRlp.h</key>
 		<data>
@@ -1008,9 +1016,13 @@
 		<data>
 		NTB7l2cHQX3gRpFm0hoFXYV37PI=
 		</data>
+		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWSolanaMessageSigner.h</key>
+		<data>
+		rVoBBAeiobPJAU1AXDfw5xE122Q=
+		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWSolanaTransaction.h</key>
 		<data>
-		BnoF+2IRslOjNBlMryMUr+6Wkrc=
+		b/yFVdw8TkLW/A2meN5dODoOB00=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWStarkExMessageSigner.h</key>
 		<data>
@@ -1066,7 +1078,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWTezosMessageSigner.h</key>
 		<data>
-		PVpCHpXzx8xfYz+R3hP/FSoDtGI=
+		0+Xa5erFIcwK/PZE9iQBfiee+BI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWTransactionCompiler.h</key>
 		<data>
@@ -1098,47 +1110,47 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/WalletCore-Swift.h</key>
 		<data>
-		XMIGbfqhySnh/XtBs/B8Ir+pVrQ=
+		vDU5xiBojS1jLjfw5yZ/ca141OQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/WalletCore.h</key>
 		<data>
-		Q1zqVjmQajrNCYdWHdILAs+T3sM=
+		t7S4w9frFzc+BtwHrUUFxxfi/W8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Info.plist</key>
 		<data>
-		ptu3h2xXslMzUl01padq8Va1wy8=
+		NsHb5CgKbAl7ENRVEg1hqu8dqcI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		mzNUfQAFr4nPlUcatpoxb+jIQIo=
+		JpeVLDgatv+rqaCzS2rRWzyHMns=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		RGfMCazS6vX7V0my2Q6sgqZPock=
+		NYzXnJztSqT5QtCQEyj/u+pqzys=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		L9mwJEgtDpy7MjjKNbuaC2NRY+E=
+		wdoYcUo6AyIY7limdcKXCGRMfh4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		RGfMCazS6vX7V0my2Q6sgqZPock=
+		NYzXnJztSqT5QtCQEyj/u+pqzys=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		mzNUfQAFr4nPlUcatpoxb+jIQIo=
+		JpeVLDgatv+rqaCzS2rRWzyHMns=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		OVezM5p/Szlcmif6+EuqkDfE3DY=
+		m/WPdFRCXUbcgFU4cYiwYG9sxic=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		fkMU3MuecUrBbXaz2ZbLhvgMoL4=
+		D4mZAV6KkjqHACLbSTebXUYFVSo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		OVezM5p/Szlcmif6+EuqkDfE3DY=
+		m/WPdFRCXUbcgFU4cYiwYG9sxic=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/module.modulemap</key>
 		<data>
@@ -1146,11 +1158,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/WalletCore</key>
 		<data>
-		8hiNedNhVVRYn1DzS5FZgH85HPc=
+		7lLfEC8QyShGjgpkHUHek0kBaRk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/_CodeSignature/CodeResources</key>
 		<data>
-		HjI9VjDfq9etAU3WcuSQwWYX0PI=
+		NezesFYfvOHtza3kACBLQlSn3xc=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWAES.h</key>
 		<data>
@@ -1170,7 +1182,7 @@
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWAnySigner.h</key>
 		<data>
-		Ny0fP5B+kR2bk+zBIes+xHYA9FI=
+		f6j+Td6hvY1FlzlK0m/o8yvFUTQ=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWAsnParser.h</key>
 		<data>
@@ -1278,7 +1290,7 @@
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWEip7702.h</key>
 		<data>
-		6oLndXMYacisJZ0z9t5qK6M1TlQ=
+		PCDs00uEEsavKXGJcvHc8kF+OjY=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWEthereum.h</key>
 		<data>
@@ -1302,7 +1314,7 @@
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWEthereumMessageSigner.h</key>
 		<data>
-		7SCtRDV8sG4zkrj5safjw1tF5Zk=
+		+qoOxHrZvZ0n6OcNxEkLPRSBZaA=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWEthereumRlp.h</key>
 		<data>
@@ -1396,9 +1408,13 @@
 		<data>
 		NTB7l2cHQX3gRpFm0hoFXYV37PI=
 		</data>
+		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWSolanaMessageSigner.h</key>
+		<data>
+		rVoBBAeiobPJAU1AXDfw5xE122Q=
+		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWSolanaTransaction.h</key>
 		<data>
-		BnoF+2IRslOjNBlMryMUr+6Wkrc=
+		b/yFVdw8TkLW/A2meN5dODoOB00=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWStarkExMessageSigner.h</key>
 		<data>
@@ -1454,7 +1470,7 @@
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWTezosMessageSigner.h</key>
 		<data>
-		PVpCHpXzx8xfYz+R3hP/FSoDtGI=
+		0+Xa5erFIcwK/PZE9iQBfiee+BI=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWTransactionCompiler.h</key>
 		<data>
@@ -1486,43 +1502,43 @@
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/WalletCore-Swift.h</key>
 		<data>
-		XMIGbfqhySnh/XtBs/B8Ir+pVrQ=
+		vDU5xiBojS1jLjfw5yZ/ca141OQ=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/WalletCore.h</key>
 		<data>
-		Q1zqVjmQajrNCYdWHdILAs+T3sM=
+		t7S4w9frFzc+BtwHrUUFxxfi/W8=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-macos.abi.json</key>
 		<data>
-		mzNUfQAFr4nPlUcatpoxb+jIQIo=
+		JpeVLDgatv+rqaCzS2rRWzyHMns=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
 		<data>
-		fcYhkThP1rIFNyxfxlbMzaR21K0=
+		AM4EoegSSQMXoNDuQaXvL1Ms7CA=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-macos.swiftdoc</key>
 		<data>
-		ZC9vlcU1ttfFDuB/f4gO/zwZpgs=
+		7mEvHxwLaOZWnbt/xsaQ0zXgNcU=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-macos.swiftinterface</key>
 		<data>
-		fcYhkThP1rIFNyxfxlbMzaR21K0=
+		AM4EoegSSQMXoNDuQaXvL1Ms7CA=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-macos.abi.json</key>
 		<data>
-		mzNUfQAFr4nPlUcatpoxb+jIQIo=
+		JpeVLDgatv+rqaCzS2rRWzyHMns=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
 		<data>
-		Lzt+qTkto7b0MgYTo7H2fk/Nf4I=
+		mdfG1LFQK1oy+YhvNCGkvSFS67s=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-macos.swiftdoc</key>
 		<data>
-		GFtE/RLjQVl68YWluaQgpvOPvtM=
+		hH7izicHYzF5GLFrq7DUHw5tNBc=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-macos.swiftinterface</key>
 		<data>
-		Lzt+qTkto7b0MgYTo7H2fk/Nf4I=
+		mdfG1LFQK1oy+YhvNCGkvSFS67s=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/module.modulemap</key>
 		<data>
@@ -1530,15 +1546,15 @@
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Resources/Info.plist</key>
 		<data>
-		Uw7LcQ/muTmlVJczt1YjzaSqEkQ=
+		/LN8eLeWbTS0Ft/CqwICcpaBoUY=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/WalletCore</key>
 		<data>
-		p8DV3Dpl5JyyurLdmwcXbWSuWYE=
+		754Z8qv3fL87rpTwNZwHNn6Vm/8=
 		</data>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<data>
-		Xdia/03U9KDB45NP8QQMvZ7o6dA=
+		pHywqW0UE5H2MnDISC2QLo3fCak=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -1575,7 +1591,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zMV14dpVp+VGEzD+7jdBszjZBv7XlnH0OFWjdFWUB6g=
+			WcXhEpUbvCd5Zoeznp+vfFc5BJLgsDJvSSLUalewtfQ=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Headers/TWAsnParser.h</key>
@@ -1764,7 +1780,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y9hzfYG6EacJgwlazWFJZrjsCx00cqXW1qDFxHNQ2WU=
+			NgDTcqJ7ZoI+nr5RGNhP8YVkECCWoDMtXxR8Fvym7qI=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Headers/TWEthereum.h</key>
@@ -1806,7 +1822,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JWWY7/6VJmq5NzvqVx9JxBFUwxaLiJTY80SOn/Rh/5M=
+			hbpaqyDj2PjhV/6vTcSVdjJiGp/PBsNSksYTMNVQgZg=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Headers/TWEthereumRlp.h</key>
@@ -1970,11 +1986,18 @@
 			fBl0ajsmzolwV/MCQLg523yoQ7g5fqAf2SJsroCQ6w0=
 			</data>
 		</dict>
+		<key>ios-arm64/WalletCore.framework/Headers/TWSolanaMessageSigner.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			jmDp/+sqXZQQF0cBs9mNDm2XhR19u9erTLkZSd6reW4=
+			</data>
+		</dict>
 		<key>ios-arm64/WalletCore.framework/Headers/TWSolanaTransaction.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NcxPmKBc8EMPDBnwx9AKaU3QntVQJ/38yPDmke+ehfQ=
+			HclLBBXth0dzY3c/5uPdhySL987OkI7eHE+rg2gXxwY=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Headers/TWStarkExMessageSigner.h</key>
@@ -2072,7 +2095,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RtVs2qGSCjobbpGupyxmTXpzv56SzhLj13fvd9hhZF8=
+			4kXKgzGvr4CZtAX5Y/XNBvTObuwZrPWjeW1t6alM8J8=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Headers/TWTransactionCompiler.h</key>
@@ -2128,49 +2151,49 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bi9W8IexWS2RRLCNeTJlC89WJ0crG0u6+p4XaEYwsJQ=
+			Kb9krcUOdbebfNMHHi/5VGzaVtb4pYVygGb91skjW78=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Headers/WalletCore.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			romYAfJunI8pwRrSY9it4Yz8GeaWNiiHPb02rqhXmrQ=
+			S3TYVwIGHUHO94MEHViO9smzlYoY+MIw0aUZOR7l3Dc=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			X/xJZasxYXARwz9sWRxRxUMHXwUCQOIOT2HRFZPEB8E=
+			hvpsO52S0EkgiNcJRQp1BwzWQbBDcmCA/2G0K8rnBGs=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XE+1SCuk1GYklXTfMf9GpDzX99MOi16R/J8Vg7Psil0=
+			dzMOeo1Kq3EzTH9gG9XCfFEoMAcw1HH2LfLXr4LKqHo=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vfgpqtbH/BjrzGbKXfmEiViFZutI80UqirWNFIvVBuU=
+			Vvl1TEzlWlzrKBTCRN7A1gG27LxNa3T2psd1ApH5qTo=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q005slRQJu7IywgZnbTLGGxFC20CWHF9qLXa1q2Ubm4=
+			OTjA2vDEKxJy1bsGU3hL7FoqGqjw79sdCRuvLSj5AxQ=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vfgpqtbH/BjrzGbKXfmEiViFZutI80UqirWNFIvVBuU=
+			Vvl1TEzlWlzrKBTCRN7A1gG27LxNa3T2psd1ApH5qTo=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/Modules/module.modulemap</key>
@@ -2184,14 +2207,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zzsiXeQ+78z5njhkOD7tJhr5WhZ8WpAKbvpxaajTQN8=
+			VePBDOVj+qzCwR6o7tJzws1UnSKiVFd6ENlryZjC5SQ=
 			</data>
 		</dict>
 		<key>ios-arm64/WalletCore.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XyTW291Xo5pnob8B1tduEcbYVUOB2Ux2ktgschTTC4U=
+			ob60VXI3mh5lRHp5tcmeMFb6Z+GHYZCHdfRVkMMHrzo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Headers</key>
@@ -2241,7 +2264,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zMV14dpVp+VGEzD+7jdBszjZBv7XlnH0OFWjdFWUB6g=
+			WcXhEpUbvCd5Zoeznp+vfFc5BJLgsDJvSSLUalewtfQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWAsnParser.h</key>
@@ -2430,7 +2453,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y9hzfYG6EacJgwlazWFJZrjsCx00cqXW1qDFxHNQ2WU=
+			NgDTcqJ7ZoI+nr5RGNhP8YVkECCWoDMtXxR8Fvym7qI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWEthereum.h</key>
@@ -2472,7 +2495,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JWWY7/6VJmq5NzvqVx9JxBFUwxaLiJTY80SOn/Rh/5M=
+			hbpaqyDj2PjhV/6vTcSVdjJiGp/PBsNSksYTMNVQgZg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWEthereumRlp.h</key>
@@ -2636,11 +2659,18 @@
 			fBl0ajsmzolwV/MCQLg523yoQ7g5fqAf2SJsroCQ6w0=
 			</data>
 		</dict>
+		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWSolanaMessageSigner.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			jmDp/+sqXZQQF0cBs9mNDm2XhR19u9erTLkZSd6reW4=
+			</data>
+		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWSolanaTransaction.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NcxPmKBc8EMPDBnwx9AKaU3QntVQJ/38yPDmke+ehfQ=
+			HclLBBXth0dzY3c/5uPdhySL987OkI7eHE+rg2gXxwY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWStarkExMessageSigner.h</key>
@@ -2738,7 +2768,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RtVs2qGSCjobbpGupyxmTXpzv56SzhLj13fvd9hhZF8=
+			4kXKgzGvr4CZtAX5Y/XNBvTObuwZrPWjeW1t6alM8J8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/TWTransactionCompiler.h</key>
@@ -2794,70 +2824,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VG+v3vNMJKw8xjaosa1fJfHynvIAlNLfJ9cJRCfohbo=
+			GyWnqaJowSZ3wrIjlofxbSfvxPsp2t9S/RU9HeTvUjE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Headers/WalletCore.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			romYAfJunI8pwRrSY9it4Yz8GeaWNiiHPb02rqhXmrQ=
+			S3TYVwIGHUHO94MEHViO9smzlYoY+MIw0aUZOR7l3Dc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XE+1SCuk1GYklXTfMf9GpDzX99MOi16R/J8Vg7Psil0=
+			dzMOeo1Kq3EzTH9gG9XCfFEoMAcw1HH2LfLXr4LKqHo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EucdFyVj4ueT/Uul6m4IH8L9sLnHpZ83xzGkeOzqvq4=
+			sQN3eYqQ0XRgYJ0i1H5BlxLjp0x6EH04og1giPNSp6k=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HvOd/ThDOcpkLqq0fqy43vPTKeIKANnojnBvG1y6U24=
+			et0fPep9v6JDLaW1LbIFmWAVeCOGSHkhmc3acaNY+tE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EucdFyVj4ueT/Uul6m4IH8L9sLnHpZ83xzGkeOzqvq4=
+			sQN3eYqQ0XRgYJ0i1H5BlxLjp0x6EH04og1giPNSp6k=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XE+1SCuk1GYklXTfMf9GpDzX99MOi16R/J8Vg7Psil0=
+			dzMOeo1Kq3EzTH9gG9XCfFEoMAcw1HH2LfLXr4LKqHo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Yxop9RYp99tDdKxAV4AHNMTAnxMRBhVqnPiwFczYST8=
+			fBAQkHkTZTm1Xpfbfq8cp7Hyd7dZYqS3VNgSD01ZcBI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OedKawdyLfSCvcmClQn32V03WnW93DmPGOpVhdD4bWQ=
+			GK8CF1Kq2LUFCjRX7IIw8fECKiw9ZfENapnwhwCCOCU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Yxop9RYp99tDdKxAV4AHNMTAnxMRBhVqnPiwFczYST8=
+			fBAQkHkTZTm1Xpfbfq8cp7Hyd7dZYqS3VNgSD01ZcBI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/Modules/module.modulemap</key>
@@ -2871,21 +2901,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SOqqvEQFVhlmPg4X0Ma0YKx/yl7wDLg2fK3i5j80eyA=
+			Prr80pdGPKhEWjz2GMRP1YUGicrfdauFvmMUQWRr4Fs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/WalletCore</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Beatr3sHV1zVrulPrAA/LnG72W4+OwWHLp5ogOQUxM8=
+			QTsP3IJupCFlNVEy5kiNnU3oN7AlGtPsmOpJetNcf5Y=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RKLemd9wjf+x1Fcw0aRJOGM5EFhnl+LJALabD+xsfFw=
+			A8tdnhGJ6k26quty66LiUo5A7VCL9ZtLOoTMBEtZ5Lg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/WalletCore.framework/Versions/Current</key>
@@ -2930,7 +2960,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zMV14dpVp+VGEzD+7jdBszjZBv7XlnH0OFWjdFWUB6g=
+			WcXhEpUbvCd5Zoeznp+vfFc5BJLgsDJvSSLUalewtfQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWAsnParser.h</key>
@@ -3119,7 +3149,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y9hzfYG6EacJgwlazWFJZrjsCx00cqXW1qDFxHNQ2WU=
+			NgDTcqJ7ZoI+nr5RGNhP8YVkECCWoDMtXxR8Fvym7qI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWEthereum.h</key>
@@ -3161,7 +3191,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JWWY7/6VJmq5NzvqVx9JxBFUwxaLiJTY80SOn/Rh/5M=
+			hbpaqyDj2PjhV/6vTcSVdjJiGp/PBsNSksYTMNVQgZg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWEthereumRlp.h</key>
@@ -3325,11 +3355,18 @@
 			fBl0ajsmzolwV/MCQLg523yoQ7g5fqAf2SJsroCQ6w0=
 			</data>
 		</dict>
+		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWSolanaMessageSigner.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			jmDp/+sqXZQQF0cBs9mNDm2XhR19u9erTLkZSd6reW4=
+			</data>
+		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWSolanaTransaction.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NcxPmKBc8EMPDBnwx9AKaU3QntVQJ/38yPDmke+ehfQ=
+			HclLBBXth0dzY3c/5uPdhySL987OkI7eHE+rg2gXxwY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWStarkExMessageSigner.h</key>
@@ -3427,7 +3464,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RtVs2qGSCjobbpGupyxmTXpzv56SzhLj13fvd9hhZF8=
+			4kXKgzGvr4CZtAX5Y/XNBvTObuwZrPWjeW1t6alM8J8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/TWTransactionCompiler.h</key>
@@ -3483,77 +3520,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VG+v3vNMJKw8xjaosa1fJfHynvIAlNLfJ9cJRCfohbo=
+			GyWnqaJowSZ3wrIjlofxbSfvxPsp2t9S/RU9HeTvUjE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Headers/WalletCore.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			romYAfJunI8pwRrSY9it4Yz8GeaWNiiHPb02rqhXmrQ=
+			S3TYVwIGHUHO94MEHViO9smzlYoY+MIw0aUZOR7l3Dc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PyVAAtBBsyV5trqxfnj2gBL29WMPvF2B8m64n9qjEQc=
+			pzXL+zyA6DjZJ/zAxJ82jT++E2SODCi/F7R14wTgpP4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XE+1SCuk1GYklXTfMf9GpDzX99MOi16R/J8Vg7Psil0=
+			dzMOeo1Kq3EzTH9gG9XCfFEoMAcw1HH2LfLXr4LKqHo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZK889Srtr+aA/2Lrz0AT5oGclGld3cJrZxW6WkGukL8=
+			cPQJ4EASCBU3l1j0UInY1hzSRnCnqT8WR8oYn3ttvsA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EbBGTJzwJakVvV6I4jfm/cNsYy+s1o5SFLhp2tbzcXY=
+			Q5+S0Ex28ieZh9EWecLsDNy/zBVwHuN+vq8QS20juJs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZK889Srtr+aA/2Lrz0AT5oGclGld3cJrZxW6WkGukL8=
+			cPQJ4EASCBU3l1j0UInY1hzSRnCnqT8WR8oYn3ttvsA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XE+1SCuk1GYklXTfMf9GpDzX99MOi16R/J8Vg7Psil0=
+			dzMOeo1Kq3EzTH9gG9XCfFEoMAcw1HH2LfLXr4LKqHo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sflwiJf+MTQdXV0JCxrVXpYmVSp+LY6Its7cQxbMqLU=
+			RmHLU8GtDGe29oRxJsruTLPp8JE/8SsvNyBUV/PqoGA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			u6KwAq/wnig3kCXai/BdDnnY7SBi2pPUfDsSzaFy+BA=
+			WZpdlBSSuooKbdb9h3GaVrsPuqugYNaWs/p+HE6S7O8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/WalletCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sflwiJf+MTQdXV0JCxrVXpYmVSp+LY6Its7cQxbMqLU=
+			RmHLU8GtDGe29oRxJsruTLPp8JE/8SsvNyBUV/PqoGA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/Modules/module.modulemap</key>
@@ -3567,14 +3604,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fOoNB7O7D5RP144wCxkKC0fsqo5o40pMXOcsMI/rhlo=
+			pEftC7RDmavWfAZ6CY4NNCjBD+ZTMZJIaEnCykxfHVM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/WalletCore.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2vojy/j1FWoia5/+rmrCATWGasU50XIhSsXWyX7dxuw=
+			Ck4s/o9L7C9QyR7qmyP6woGmm1Pfh1b6J2az5h3huDU=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Headers</key>
@@ -3624,7 +3661,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zMV14dpVp+VGEzD+7jdBszjZBv7XlnH0OFWjdFWUB6g=
+			WcXhEpUbvCd5Zoeznp+vfFc5BJLgsDJvSSLUalewtfQ=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWAsnParser.h</key>
@@ -3813,7 +3850,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y9hzfYG6EacJgwlazWFJZrjsCx00cqXW1qDFxHNQ2WU=
+			NgDTcqJ7ZoI+nr5RGNhP8YVkECCWoDMtXxR8Fvym7qI=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWEthereum.h</key>
@@ -3855,7 +3892,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JWWY7/6VJmq5NzvqVx9JxBFUwxaLiJTY80SOn/Rh/5M=
+			hbpaqyDj2PjhV/6vTcSVdjJiGp/PBsNSksYTMNVQgZg=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWEthereumRlp.h</key>
@@ -4019,11 +4056,18 @@
 			fBl0ajsmzolwV/MCQLg523yoQ7g5fqAf2SJsroCQ6w0=
 			</data>
 		</dict>
+		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWSolanaMessageSigner.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			jmDp/+sqXZQQF0cBs9mNDm2XhR19u9erTLkZSd6reW4=
+			</data>
+		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWSolanaTransaction.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NcxPmKBc8EMPDBnwx9AKaU3QntVQJ/38yPDmke+ehfQ=
+			HclLBBXth0dzY3c/5uPdhySL987OkI7eHE+rg2gXxwY=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWStarkExMessageSigner.h</key>
@@ -4121,7 +4165,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RtVs2qGSCjobbpGupyxmTXpzv56SzhLj13fvd9hhZF8=
+			4kXKgzGvr4CZtAX5Y/XNBvTObuwZrPWjeW1t6alM8J8=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/TWTransactionCompiler.h</key>
@@ -4177,70 +4221,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VG+v3vNMJKw8xjaosa1fJfHynvIAlNLfJ9cJRCfohbo=
+			GyWnqaJowSZ3wrIjlofxbSfvxPsp2t9S/RU9HeTvUjE=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Headers/WalletCore.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			romYAfJunI8pwRrSY9it4Yz8GeaWNiiHPb02rqhXmrQ=
+			S3TYVwIGHUHO94MEHViO9smzlYoY+MIw0aUZOR7l3Dc=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-macos.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XE+1SCuk1GYklXTfMf9GpDzX99MOi16R/J8Vg7Psil0=
+			dzMOeo1Kq3EzTH9gG9XCfFEoMAcw1HH2LfLXr4LKqHo=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TslhjfTcuGJvGVJRtoMOPyyqCXUssBrPlCBpFXsviz8=
+			y5oguxpUWxuzY6XTMbDoJaf8rXcDO2eMDGoUiMbCsaA=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-macos.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BrJ87jtjt7IEMK8o4d3QrLRhp4Y18hNQp9FdrCybEsQ=
+			VDselR9+gedVa0+HyKn7h9Jc78vYCphyLS/b2BknpMo=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/arm64-apple-macos.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TslhjfTcuGJvGVJRtoMOPyyqCXUssBrPlCBpFXsviz8=
+			y5oguxpUWxuzY6XTMbDoJaf8rXcDO2eMDGoUiMbCsaA=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-macos.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XE+1SCuk1GYklXTfMf9GpDzX99MOi16R/J8Vg7Psil0=
+			dzMOeo1Kq3EzTH9gG9XCfFEoMAcw1HH2LfLXr4LKqHo=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			U0tLWZHN6/PlneRw/iakZENIuOAzrvv4oZ5044koNF8=
+			5i0/2TJGHrmsF4yI2ZRxShkrsCcE+a9w9U5gArs6ORE=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-macos.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kVFQa3O6Isr1AUEsklRKfT7iLar9wOpu7Ngu7b8wpaI=
+			EKh5aCT4TrSBKowyK1fdFlgUO29JfTJvs1gEjEB3QDo=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/WalletCore.swiftmodule/x86_64-apple-macos.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			U0tLWZHN6/PlneRw/iakZENIuOAzrvv4oZ5044koNF8=
+			5i0/2TJGHrmsF4yI2ZRxShkrsCcE+a9w9U5gArs6ORE=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/Modules/module.modulemap</key>
@@ -4254,21 +4298,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KPYc556B2KxH5Z26cekvBfj5JKLtcAKR/b2r0cHu738=
+			krMrjawaNB2reDZ8b/YUzbALGFq7+rlaXJL3t1c4a8Y=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/WalletCore</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zJOVXPes+J3w3ttVoUicqJVLb4hp7/jg9bvVFuQ0kb0=
+			8i6h/zDow0RgwNwhf9/YUKDi9k4VbsCxnKxuOJp7cfE=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SE3iJhRXxWGA0nyTWjvuUIE5buALj4G5yB/j1HGKjbI=
+			WhbG41mFBfMlfeoO1uNdPCbirTeLKAfbQm2vklaT5Q8=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/WalletCore.framework/Versions/Current</key>
